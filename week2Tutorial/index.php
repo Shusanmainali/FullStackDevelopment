@@ -9,10 +9,24 @@
     <h1>Week 2 - Advanced PHP</h1>
     <p>Full Stack Web Development - Week 2 Tutorial</p>
     <?php
+    	//Exercise 1
         $categories = ["Laptops", "phones", "Accessories","Audio"];
         foreach ($categories as  $value) {
         	echo "$value <br>";
         }
+
+        //Exercise 2
+        $product =[
+        	"name" => "wireless Mouse",
+        	"price" => 850,
+        	"Stock" => 12
+        ];
+        echo "product name:- ". $product["name"]. "<br>";
+        echo "product Price :- ". $product["price"]. "<br>";
+        echo "product stock :- ". $product["Stock"]. "<br>";
+
+        
+
     ?>
 </body>
 </html>
